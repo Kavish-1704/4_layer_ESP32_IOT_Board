@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "ESP32-Project_lib") (type "KiCad") (uri "/Users/Kavish-Sharma/Documents/kicad_projects/futureshocked KLP-5e-ESP32-sensor-board main KiCad project-Libraries/Footprints") (options "") (descr ""))
+)
