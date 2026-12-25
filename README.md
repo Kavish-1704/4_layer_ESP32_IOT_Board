@@ -74,7 +74,7 @@ OLED connector on I²C, BOOT and RESET buttons, the Q2/Q3 auto-program transisto
 
 ## PCB layout
 
-![PCB layout](IMAGES/PCB_3.png)
+![PCB layout](IMAGES/PCB_2.png)
 
 - Power is routed on In1.Cu, with each rail kept on its own copper region.
 - GND vias connect directly to the solid plane on In2.Cu.
