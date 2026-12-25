@@ -94,9 +94,7 @@ OLED connector on I²C, BOOT and RESET buttons, the Q2/Q3 auto-program transisto
 - [x] DFM clean
 - [ ] Assembly and bring-up
 
-## Known issues / next revision
 
-- Confirm the intended DC behavior of the preamp feedback. C19 in series with R30 makes the gain frequency-dependent.
 
 ## Repository structure
 
@@ -117,6 +115,7 @@ OLED connector on I²C, BOOT and RESET buttons, the Q2/Q3 auto-program transisto
 
 Open `4_LAYER_IOT_ESP.kicad_pro` in KiCad 10. Library paths are relative to the project folder. If a symbol or footprint is reported missing, check Preferences → Manage Symbol Libraries and Manage Footprint Libraries.
 
+
 ## Credits
 
-Started from the Tech Explorations KiCad ESP32-C3 tutorial. The power section, sensor conditioning, and 4-layer layout were extended from there.
+Project concept and ESP32-C3 reference design adapted from the Tech Explorations KiCad tutorial. The signal conditioning circuits, including the microphone preamp and sensor interfacing, were designed by the author, and the PCB routing was completed by the author.
